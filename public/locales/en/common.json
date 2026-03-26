@@ -1,0 +1,14 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About"
+  },
+  "home": {
+    "title": "Hello",
+    "subtitle": "Welcome to my project"
+  },
+  "about": {
+    "title": "About",
+    "body": "This is the about page."
+  }
+}
